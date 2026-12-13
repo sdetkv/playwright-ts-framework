@@ -1,0 +1,4 @@
+scenario,username,expectedOutcome,expectedMessage
+standard user can sign in,standard_user,success,
+locked out user is rejected,locked_out_user,locked,"Epic sadface: Sorry, this user has been locked out."
+unknown user is rejected,invalid_user,invalid,Epic sadface: Username and password do not match any user in this service

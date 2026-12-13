@@ -1,0 +1,20 @@
+[
+  {
+    "scenario": "standard user can sign in",
+    "username": "standard_user",
+    "expectedOutcome": "success",
+    "expectedMessage": ""
+  },
+  {
+    "scenario": "locked out user is rejected",
+    "username": "locked_out_user",
+    "expectedOutcome": "locked",
+    "expectedMessage": "Epic sadface: Sorry, this user has been locked out."
+  },
+  {
+    "scenario": "unknown user is rejected",
+    "username": "invalid_user",
+    "expectedOutcome": "invalid",
+    "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
+  }
+]
